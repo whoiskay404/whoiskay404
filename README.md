@@ -4,7 +4,7 @@
 
 # KARABO KOSI
 
-### `whoiskay` — Cybersecurity Engineer • Penetration Tester • Web Developer
+### `whoiskay` — OffSec Engineer • Penetration Tester • Exploit & Obfuscation Developer • CyberSecurity Analyst • Web Developer
 
 <p>
   <a href="https://whoiskay.vercel.app"><img src="https://img.shields.io/badge/Portfolio-whoiskay.vercel.app-00ff41?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
