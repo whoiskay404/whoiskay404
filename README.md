@@ -4,7 +4,7 @@
 
 # KARABO KOSI
 
-### `whoiskay` — Penetration Tester | Cybersecurity Partitioner | Exploit & Obfuscation Developer | Bug Bounty Hunter | Ai Security 
+### `whoiskay` — Penetration Tester | Cybersecurity Specialist | Offensive Security Engineer | Bug Bounty Hunter | Web, Software & Ai Developer 
 
 
 <p>
